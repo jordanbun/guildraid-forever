@@ -11,7 +11,7 @@ GuildRaid helps World of Warcraft Forever guilds prepare a raid, compare upgrade
 3. In **Raid loot**, select the players, instance and boss. Compare the recommended replacements. Relative gain measures an equipment upgrade, not DPS.
 4. In **Raid planner**, an officer can create a raid, set the roster and configure soft reserves. Players can confirm or change their suggestions. Once the raid starts, officers record kills and assign drops.
 
-## GuildRaid Companion · Windows · 1.2.0.0
+## GuildRaid Companion · Windows · 1.2.1.0
 
 [Download the optional Windows x64 client](https://guildraid.gg/GuildRaid.exe) · [Current version](https://guildraid.gg/windows-version.txt)
 
