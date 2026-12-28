@@ -11,13 +11,13 @@ GuildRaid helps World of Warcraft Forever guilds prepare a raid, compare upgrade
 3. In **Raid loot**, select the players, instance and boss. Compare the recommended replacements. Relative gain measures an equipment upgrade, not DPS.
 4. In **Raid planner**, an officer can create a raid, set the roster and configure soft reserves. Players can confirm or change their suggestions. Once the raid starts, officers record kills and assign drops.
 
-## Windows · 1.1.1.0
+## GuildRaid Companion · Windows · 1.2.0.0
 
 [Download the optional Windows x64 client](https://guildraid.gg/GuildRaid.exe) · [Current version](https://guildraid.gg/windows-version.txt)
 
-The portable client connects to the hosted service. No Docker installation required. This build is unsigned. Keep your browser and Windows security protections enabled. You can use the web app without downloading the client.
+Only raid managers need the companion for automatic tracking. The guild follows the raid in the browser. No Docker installation required. This build is unsigned. Keep your browser and Windows security protections enabled. You can use the web app without downloading the client.
 
-- Launch the client and choose your character in the browser. Right-click the overlay to change the Logs folder or pause detection.
+- Launch the client and choose your character in the browser. Right-click the system tray icon to change the Logs folder or pause detection.
 - Enable /combatlog before the first pull. Optional /chatlog also records conversations locally. Turn it off after the raid.
 - Check for updates from the tray menu. Download the new version, exit GuildRaid and replace the old executable.
 
@@ -25,7 +25,7 @@ The portable client connects to the hosted service. No Docker installation requi
 
 Connecte-toi avec Battle.net et choisis un personnage. Dans **Guilde**, consulte les scores et les enchantements manquants. Dans **Raid loot**, sélectionne le groupe et le boss pour comparer les gains. Le **Raid planner** permet aux officiers de gérer les réservations, les victoires et les attributions.
 
-Le client Windows est facultatif. Cette version n’est pas signée. Conserve les protections du navigateur et de Windows. Un clic droit sur l’overlay permet de choisir le dossier Logs ou de rechercher une mise à jour.
+Le client Windows est facultatif. Cette version n’est pas signée. Conserve les protections du navigateur et de Windows. Un clic droit sur l’icône près de l’heure permet de choisir le dossier Logs ou de rechercher une mise à jour.
 
 ## Data and credits
 
