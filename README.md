@@ -1,6 +1,6 @@
 # GuildRaid · WoW Forever
 
-[Open GuildRaid](https://guildraid-forever.com/) · [Interactive preview](https://guildraid-forever.com/?welcome=1&lang=en) · [Aperçu en français](https://guildraid-forever.com/?welcome=1&lang=fr)
+[Open GuildRaid](https://guildraid.gg/) · [Interactive preview](https://guildraid.gg/?welcome=1&lang=en) · [Aperçu en français](https://guildraid.gg/?welcome=1&lang=fr)
 
 GuildRaid helps World of Warcraft Forever guilds prepare a raid, compare upgrades and record who received each drop. The web app is available in English and French. This public repository documents the project and its Windows releases. The application source is private.
 
@@ -11,9 +11,9 @@ GuildRaid helps World of Warcraft Forever guilds prepare a raid, compare upgrade
 3. In **Raid loot**, select the players, instance and boss. Compare the recommended replacements. Relative gain measures an equipment upgrade, not DPS.
 4. In **Raid planner**, an officer can create a raid, set the roster and configure soft reserves. Players can confirm or change their suggestions. Once the raid starts, officers record kills and assign drops.
 
-## Windows · 1.1.0.0
+## Windows · 1.1.1.0
 
-[Download the optional Windows x64 client](https://guildraid-forever.com/GuildRaid.exe) · [Current version](https://guildraid-forever.com/windows-version.txt)
+[Download the optional Windows x64 client](https://guildraid.gg/GuildRaid.exe) · [Current version](https://guildraid.gg/windows-version.txt)
 
 The portable client connects to the hosted service. No Docker installation required. This build is unsigned. Keep your browser and Windows security protections enabled. You can use the web app without downloading the client.
 
